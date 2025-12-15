@@ -1,0 +1,8 @@
+button.selected {
+  background-color: grey;
+  color: white;
+}
+
+p, h1, .buttons {
+  text-align: center;
+}

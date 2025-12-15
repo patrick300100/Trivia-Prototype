@@ -1,0 +1,22 @@
+<h1>Trivia Question</h1>
+
+<p>{{ question() }}</p>
+
+<div class="buttons">
+  @for (answer of answers(); track $index) {
+    <button (click)="selectAnswer(answer)" [class.selected]="answer === selectedAnswer">
+      {{ answer }}
+    </button>
+  }
+
+  <br>
+
+  <button (click)="check()" [disabled]="!selectedAnswer">Check Answer</button>
+  <button (click)="loadQuestion()">Next Question</button>
+
+  <br>
+
+  @if (resultMessage()) {
+    {{ resultMessage() }}
+  }
+</div>
